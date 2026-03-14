@@ -1,0 +1,8 @@
+[
+    {"id":1,"name":"Jhon Cena","age":30,"country":"USA","email":"jhon@example.com"},
+    {"id":2,"name":"Jack Sparrow","age":29,"country":"Caribbean Islands","email":"jack@example.com"},
+    {"id":3,"name":"Tony Stark","age":40,"country":"Canada","email":"tony@example.com"},
+    {"id":4,"name":"Sonny Hayes","age":52,"country":"England","email":"sonny@example.com"},
+    {"id":5,"name":"Thor Odinson","age":35,"country":"Asgard","email":"thor@example.com"},
+    {"id":6,"name":"Tyler Durden","age":25,"country":"London","email":"tyler@example.com"}
+]
